@@ -84,8 +84,8 @@ Host MyserverSH-pub
 
 Host PKX110 pkx110
     HostName 10.126.126.11
-    User u0_a405
-    Port 8022
+    User root
+    Port 22
     IdentitiesOnly yes
     PubkeyAuthentication yes
     ServerAliveInterval 30
@@ -93,8 +93,8 @@ Host PKX110 pkx110
 
 Host PGP110 pgp110
     HostName 10.126.126.12
-    User u0_a284
-    Port 8022
+    User root
+    Port 22
     IdentitiesOnly yes
     PubkeyAuthentication yes
     ServerAliveInterval 30
@@ -102,8 +102,8 @@ Host PGP110 pgp110
 
 Host iPA2556 ipa2556
     HostName 10.126.126.13
-    User u0_a308
-    Port 8022
+    User root
+    Port 22
     IdentitiesOnly yes
     PubkeyAuthentication yes
     ServerAliveInterval 30
